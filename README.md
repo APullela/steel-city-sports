@@ -4,6 +4,8 @@ A single-page web app that tracks the Pittsburgh Penguins (NHL), Pirates (MLB)
 and Steelers (NFL) with live data: scores, box scores, rosters, standings,
 injuries and playoff brackets. Plain HTML, CSS and JavaScript with no build step.
 
+**[Open it here](https://apullela.github.io/steel-city-sports/)**
+
 ## Running it
 
 You need Python 3, which macOS already has.
